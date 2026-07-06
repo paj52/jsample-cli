@@ -1,0 +1,6 @@
+[project]
+name = "jsample-cli"
+version = "0.1.0"
+description = "Sample and split JSONL datasets with a fixed seed"
+authors = [{ name = "Lotte Richter" }]
+requires-python = ">=3.10"
